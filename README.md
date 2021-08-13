@@ -24,7 +24,7 @@ Original pre-trained model can be found here: https://huggingface.co/BSC-TeMU/ro
 The dataset used is the one from the [SQAC corpus](https://huggingface.co/datasets/BSC-TeMU/SQAC).
 
 ## Evaluation and results
-F1 Score: 0.7923
+F1 Score: 0.7923 (average of 5 runs).
 
 For evaluation details visit our [GitHub repository](https://github.com/PlanTL-SANIDAD/lm-spanish).
 
