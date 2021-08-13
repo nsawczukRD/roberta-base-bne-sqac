@@ -10,7 +10,7 @@ tags:
 - "ner"
 datasets:
 - "bne"
-- "capitel"  
+- "sqac"  
 metrics:
 - "f1"
 
