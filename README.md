@@ -9,8 +9,7 @@ tags:
 - "capitel"
 - "ner"
 datasets:
-- "bne"
-- "sqac"  
+- "BSC-TeMU/SQAC"  
 metrics:
 - "f1"
 
