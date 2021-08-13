@@ -6,8 +6,8 @@ tags:
 - "national library of spain"
 - "spanish"
 - "bne"
-- "capitel"
-- "ner"
+- "qa"
+- "question answering"
 datasets:
 - "BSC-TeMU/SQAC"  
 metrics:
